@@ -1,0 +1,554 @@
+:root{
+    --blue: #007bff;
+    --indigo: #6610f2;
+    --purple: #6f42c1;
+    --pink: #e83e8c;
+    --red: #dc3545;
+    --orange: #fd7e14;
+    --yellow: #ffc107;
+    --green: #28a745;
+    --teal: #20c997;
+    --cyan: #17a2b8;
+    --white: #fff;
+    --gray: #6c757d;
+    --gray-dark: #343a40;
+    --primary: #007bff;
+    --secondary: #6c757d;
+    --success: #28a745;
+    --info: #17a2b8;
+    --warning: #ffc107;
+    --danger: #dc3545;
+    --light: #f8f9fa;
+    --dark: #343a40;
+ }
+ *{
+    margin: 0;
+    padding: 0;
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.container{
+     width: 80%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 20px;
+}
+    .social-icon{
+  position:absolute;
+  left:50px;
+  top:40%;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.social-icon img{
+  width:30px;
+}
+
+
+.header{
+    font-size: 22px;
+    margin-top: 20px;
+    display:flex;
+    justify-content: space-between;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: #343a40;
+    margin-right: 30px;
+    font-weight:500;
+}
+.navbar ul li a:hover{
+   color: red;
+}
+.navbar ul li{
+    display: inline-block;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.hero-left{
+    font-size: 30px;
+    margin-right: 25px;
+}
+.hero-left h1{
+margin-bottom: 20px;
+color: #343a40;
+}
+.hero-left p{
+    font-size: 20px;
+    color: #6c757d;
+    line-height: 1.5;
+}
+.hero-right{
+  margin-right: 26px;
+   margin-top: 30px;
+   
+}
+
+.button{
+    display: flex;
+    gap: 40px;
+}
+.btn-play { text-decoration: none; 
+    color: #222; 
+    display: flex; 
+    align-items: center;
+     gap: 10px;
+     font-size: 28px;
+     margin-top: 20px;
+   
+   }
+   .btn-play:hover{
+    color: blue;
+   }
+.hero-right img{
+    width: 580px;
+    
+}
+
+
+
+.features{
+    display: flex;
+    gap:35px;
+    margin-top:60px;
+ 
+}
+.features .item{
+text-align: center;
+
+}
+
+.features h3{
+ font-size:20px;
+ font-weight:600;
+  
+}
+.button{
+padding: 20px 0;
+}
+.btn{
+border: none;
+} 
+ 
+.btn.primary{
+    background-color: #dc3545;
+    color:#fff;
+    padding:15px 46px;
+    border-radius:50px;
+}
+ .btn.primary:hover{
+background-color: red;
+}
+.about-container{
+   display:flex; 
+  gap:80px; 
+  margin-top: 68px;
+  align-items: flex-start;
+ 
+}
+
+
+.about-images{
+  width:50%;
+  position:relative;
+}
+
+.img-one{
+  width:100%;
+  
+}
+
+.img-two{
+  width:60%;
+  position:absolute;
+  bottom:-20px;
+  right:-90px;
+ 
+}
+
+
+.about-content{
+  width:50%;
+  padding-left: 70px;
+ 
+ 
+}
+
+.about-title{
+  color:#dc3545;
+  font-size:25px;
+ position: relative;
+ margin-top: -5px;
+}
+.about-title::after{
+    content: "";
+    width: 100px;
+    height: 3px;
+    background-color: black;
+    position: absolute;
+      top: 50%;
+   margin-left: 15px;
+}
+
+.about-title1{
+  font-size:60px;
+  color:#343a40;
+  margin-top: 20px;
+ 
+}
+
+.about-content p{
+  color: #6c757d;
+  line-height:1.8;
+  font-size: 22px;
+   margin-top:25px;
+}
+
+.btn{
+  background-color: #dc3545;
+  color:#fff;
+  border:none;
+  padding:15px 40px;
+  font-size:16px;
+  border-radius:30px;
+  margin-top: 20px;
+}
+
+.btn:hover{
+  background:red;
+}
+.about-page{
+  margin-top: 90px;
+  padding: 20px 0;
+}
+
+.featureds{
+  display: flex;
+  gap: 28px;
+  margin-top: 70px;
+  
+}
+
+.card{
+    color: #dc3545;
+    margin-bottom: 15px;
+    font-size: 28px;
+    position: relative;
+}
+.card::after{
+   content: "";
+   width: 100px;
+   height: 3px;
+   background-color: black;
+   position: absolute;
+   top: 50%;
+  margin-left: 15px;
+}
+.card2{
+    font-size: 30px;
+}
+.featured{
+  background:#f3efef;
+  width: 35%;
+}
+.featured:hover{
+    background-color: #ffffff;
+}
+
+.featured img{
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.featured h3{
+  margin: 18px 18px 10px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.featured p{
+  margin: 0 15px 8px;
+  color: #777;
+  font-size: 25px;
+  line-height: 1.3;
+
+}
+
+.stars{
+  margin: 0 15px;
+  color: #fbbf24;
+  font-size: 25px;
+  letter-spacing: 3px;
+}
+
+.price{
+display: flex;
+
+}
+.price h3{
+   margin: 4px 40px 50px;
+   color: #dc3545;
+  font-weight: bold;
+  font-size: 30px; 
+}
+
+ .hero-banner1{
+background-image:url(/Assets/images/side-view-french-fries-stainless-steel-mini-basket-with-salt-burger-table.jpg);
+height: 400px;
+background-size:cover ;
+margin-top: 85px;
+
+}
+.hero-content{
+    text-align: center;
+      color: #fff;
+    padding-top:130px;
+}
+.hero-small{
+    font-size: 25px;
+}
+.botton{
+padding: 20px 55px;
+background-color: #dc3545;
+border:none;
+border-radius: 50px;
+color: #fff;
+margin-top: 15px;
+}
+.botton:hover{
+    background-color: red;
+}
+
+.footer {
+  background: #fff7f4;
+  padding: 80px 200px 30px;
+  margin-top: 90px;
+  height: 500px;
+}
+
+.footer-container {
+  display: flex;
+  gap: 70px;
+  flex-wrap: wrap;
+}
+
+.footer-box h3 {
+  font-size: 23px;
+  margin-bottom: 20px;
+  color: #1f1f1f;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin-bottom: 12px;
+  color: #777;
+  line-height: 1.8;
+  font-size: 20px;
+
+}
+
+.footer-box ul li:hover {
+  color: red;
+ 
+}
+
+.newsletter p {
+  color: #777;
+  margin-bottom: 20px;
+
+}
+
+.newsletter-form {
+  display: flex;
+}
+
+.newsletter-form input {
+  padding: 12px;
+  border: 1px solid black;
+  width: 300px;
+  height: 14px;
+  
+}
+
+.newsletter-form button {
+  background: #ff3d00;
+  border: none;
+  color: #fff;
+  padding: 0px 18px;
+  font-size: 18px;
+  margin-top: -2px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 60px;
+  color: #777;
+  font-size: 18px;
+}
+
+.social-icons span {
+  background: #1f1f2e;
+  color: #fff;
+  padding: 8px 15px;
+  margin-left: 8px;
+  font-size: 13px;
+
+}
+.social-icons:hover{
+    color: red;
+}
+@media (max-width: 1200px) {
+    .container {
+        max-width: 95%;
+    }
+    .hero-right img {
+        width: 450px;
+    }
+    .footer {
+        padding: 60px 50px;
+    }
+  
+}
+
+
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    .hero-right img {
+        width: 80%;
+    }
+    .button {
+        justify-content: center;
+    }
+    .about-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+    .about-images, .about-content {
+        width: 100%;
+        padding-left: 0;
+    }
+    .img-two {
+        right: 0; 
+    }
+    .menu-grid {
+        grid-template-columns: 1fr; 
+    }
+    .menu-card {
+        width: 90%;
+        margin: auto;
+    }
+    .container-main {
+        height: auto;
+        padding: 50px 20px;
+    }
+    .main-con {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .main-left, .main-right {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .navbar ul {
+        padding: 0;
+    }
+    .navbar ul li a {
+        margin-right: 15px;
+        font-size: 16px;
+    }
+    .hero-left h1 {
+        font-size: 32px;
+    }
+    .features {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .featureds, .chefs, .blogs {
+        flex-direction: column;
+        align-items: center;
+    }
+    .featured, .chef, .blog {
+        width: 90%; 
+    }
+    .pizza img {
+        width: 100%;
+    }
+    .offer-box {
+        position: relative; 
+        width: 100%;
+        right: 0;
+        top: 0;
+        height: auto;
+        padding: 20px;
+    }
+    .offer-box h1 { font-size: 35px; }
+    .offer-box h2 { font-size: 25px; }
+    
+    .container-about {
+        height: auto;
+        padding-bottom: 30px;
+    }
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    .newsletter-form {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .hero-left h1 {
+        font-size: 24px;
+    }
+    .about-title1 {
+        font-size: 28px;
+    }
+    .social-icon {
+        display: none; 
+    }
+    .btn.primary, .botton {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+
